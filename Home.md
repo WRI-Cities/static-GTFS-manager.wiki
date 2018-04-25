@@ -1,0 +1,5 @@
+Welcome to the static-GTFS-manager wiki!
+
+[[Running on Ubuntu OS]]
+
+[[Running on Windows OS with Python 3]]
