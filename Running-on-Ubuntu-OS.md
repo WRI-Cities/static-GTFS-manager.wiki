@@ -96,8 +96,9 @@ This should tell pip3 to ignore the exact numpy version mandate in the pandas in
 
 OR
 
-2. Set pip package installer to 9.0.3 version. Back then, it did not pay heed to the exact version mandate. `pip3 install pip==9.0.3`
+2. Set pip package installer to 9.0.3 version. Back then, it did not pay heed to the exact version mandate. `pip3 install pip==9.0.3`  
+And then, `pip3 install pandas`  
 
-Hopefully this versions conflict will get resolved as pip and pandas progress and new versions come. Reference: https://github.com/pandas-dev/pandas/issues/20697#issuecomment-384350250
+Hopefully this versions conflict will get resolved as pip and pandas progress and new versions come. These are well covered in issues raised on their github repos. Reference: https://github.com/pandas-dev/pandas/issues/20697#issuecomment-384350250
 
 ----
