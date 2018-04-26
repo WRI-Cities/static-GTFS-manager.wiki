@@ -70,6 +70,7 @@ python3 GTFSManager.py
 Note: If you want to keep a **permanent** virtual environment, you can setup the VIRTUAL folder under `/home/` or anywhere on your system ***that doesn't have a space in the path name***. This is a big current bug about pip installer in virtual environments: It can't tolerate spaces in the absolute path. Which is also why I didn't show a relative path way.. there's high chances one of your folders or even the hard drive name as a space in it.
 
 ----
+## C. Notes, extended explanations
 
 ### Do we really need to be so strict about package versions?  
 Not really. This is just the recommended settings that we ***know*** to work for sure. Go ahead and try with the latest.. there might even be some improvements in performance! If the program is working fine with a later version, then please file an issue requesting the developers to edit the requirements.txt file and raise the version numbers to have them match current values. Or, you can fork, make the changes at your end and put in a pull request. We'll have to test the whole thing out properly though before proceeding.
