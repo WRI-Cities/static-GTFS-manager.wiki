@@ -6,7 +6,7 @@ cd static-GTFS-manager
 pip3 install pandas tornado xmltodict tinydb pycryptodomex --user
 python3 GTFSManager.py
 ```
-*Note: We'll be installing whatever's the latest version of the respective packages the program needs. There can be breaking changes in newer versions some years down the line that make the program inoperable with them. If that happens on your end, please follow the virtual environment way shown below.*
+*Note: We'll be installing whatever's the latest version of the respective packages the program needs *(because that's what you do when you're installing a package directly on the core system)*. There can be breaking changes in newer versions some years down the line that make the program inoperable with them. If that happens on your end, please follow the virtual environment way shown below.*
 
 *Note: You might encounter a problem with installing pandas. Scroll down to **"Solving pip pandas installation problem"** heading to resolve that.*
 
