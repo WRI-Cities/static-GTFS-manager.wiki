@@ -7,3 +7,5 @@ Welcome to the static-GTFS-manager wiki!
 [[Changing the password]]
 
 [[Technical Overview]]
+
+[[Chunking of larger tables in DB]]
