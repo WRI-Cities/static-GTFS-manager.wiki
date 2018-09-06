@@ -1,5 +1,5 @@
-This is an after-the-whole-thing-has-happened placeholder issue for a major change that got finalized with v2.0.0 in Sep 2018, but was in backburner development since May 2018.  
-Will share documentation regarding it here later.
+Documenting a major development in this project that took a long time to fine-tune and got finalized with v2.0.0 in Sep 2018, but was in backburner development since May 2018.  
+Will share documentation regarding it here.
 
 ## Basic problem statement
 The `stop_times.txt` file (and `shapes.txt` also in some cases) can be HUGE, million+ rows  Reading and writing these took extremely long time, and in many cases, simply errored out with a memory error, in the older json-based DB system. And the json files created there were also huge. This is given in detail in #4 .
