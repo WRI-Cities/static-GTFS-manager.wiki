@@ -6,10 +6,12 @@ Welcome to the static-GTFS-manager wiki!
 
 [[Standalone Windows Executable]]
 
+[[Deploy your own herokuapp instance]]
+
 [[Changing the password]]
 
 [[Technical Overview]]
 
 [[Chunking of larger tables in DB]]
 
-[[Deploy your own herokuapp instance]]
+[[deleteRules.csv for deciding deleting or zapping]]
