@@ -11,3 +11,5 @@ Welcome to the static-GTFS-manager wiki!
 [[Technical Overview]]
 
 [[Chunking of larger tables in DB]]
+
+[[Deploy your own herokuapp instance]]
