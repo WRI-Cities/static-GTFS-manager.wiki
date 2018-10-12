@@ -5,7 +5,8 @@ python3 utilities/encrypt.py "password"
 mv rsa_key.bin ./pw/
 ```
 
-### Changing the password on Windows
+### Changing the password on Windows  
+EDIT: 12 Oct 18: Yikes, didn't carry this forward in subsequent releases! Will try to include a standalone exe from next release.
 - In the main prgram folder, double-click a shortcut named "encrypt". 
 - That will launch the same program in interactive mode. 
 - It will ask you to enter a password, and will generate an `rsa_key.bin` file for you in the main folder.
