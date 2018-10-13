@@ -10,8 +10,21 @@ Scroll to next heading. ~~
 ***
 
 ## B. Using a virtual environment
-*This is the recommended way, to ensure you have the exact versions of python and dependencies that the programmer had at the time of making the software, and to avoid interference with the rest of your system. *
+*This is the recommended way, to ensure you have the exact versions of python and dependencies that the programmer had at the time of making the software, and to avoid interference with the rest of your system.*
 
+### All commands together
+```
+git clone https://github.com/WRI-Cities/static-GTFS-manager.git
+cd static-GTFS-manager
+pip install virtualenv --user
+virtualenv -p python3.6 ~/VIRTUAL
+source ~/VIRTUAL/bin/activate
+which python
+pip install -r requirements.txt
+python GTFSManager.py
+```
+
+### One by one
 1. Open Terminal (linux command prompt) and clone this repo to your side:  
 `git clone https://github.com/WRI-Cities/static-GTFS-manager.git`
 
@@ -54,17 +67,7 @@ which python
 Note: During this whole time, we did create a virtual environment at `~/VIRTUAL/` but in the Terminal we stayed at the program's working folder only. We didn't navigate anywhere else.
 
 
-### All commands together
-```
-git clone https://github.com/WRI-Cities/static-GTFS-manager.git
-cd static-GTFS-manager
-pip install virtualenv --user
-virtualenv -p python3.6 ~/VIRTUAL
-source ~/VIRTUAL/bin/activate
-which python
-pip install -r requirements.txt
-python GTFSManager.py
-```
+
 ----
 
 ## C. Notes, extended explanations
