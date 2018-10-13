@@ -6,7 +6,7 @@
 6. We now create a virtual environment (no it won't be another folder, stay where you are.. just run the commands huh?) and install the required python modules:
 7. Run these commands. You might be shown some prompts and asked to confirm. Just go with the flow.
 ```
-conda create -n gtfs python=3  
+conda create -n gtfs python=3.6  
 activate gtfs  
 pip install -r requirements.txt  
 ```
@@ -32,3 +32,5 @@ Open http://localhost:5000 in your Browser if you don't see it opening automatic
 **Virtual Environment**: Python provides a way to create a virtual environment where the packages you download will not interfere with the main python installation. This becomes useful when you want to run a program having fixed dependencies and in later years the new versions change things that may break your program.  
 
 **pip install** : `pip` and even `conda` which you can use if pip doesn't work at your end, are standard package managers in python. They download these packages/modules from official sources.
+
+**Python 3.6 and not 3.7**: As of Oct 2018, because one of the modules/packages doesn't work on 3.7 yet. See https://github.com/WRI-Cities/static-GTFS-manager/issues/124 
