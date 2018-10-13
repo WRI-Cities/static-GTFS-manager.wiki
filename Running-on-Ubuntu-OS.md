@@ -1,19 +1,16 @@
 ## A. Directly on system Python3
 Note: It is __recommended__ to go the virtual environment way instead. Still, if you're fine with it...  
 ```
-git clone https://github.com/WRI-Cities/static-GTFS-manager.git
-cd static-GTFS-manager
-pip3 install numpy tables pandas tornado xmltodict tinydb pycryptodomex --user
-python3 GTFSManager.py
+~~ nope, do it in a virtual environment only. 
+I ain't looking into your bugs if you do this in the main env. 
+Scroll to next heading. ~~
 ```
-*Note: Above you're installing whatever's the latest version of the respective packages the program needs _(because that's what you do when you're installing a package directly on the core system)_. There can be breaking changes in newer versions some years down the line that make the program inoperable with them. If that happens on your end, please follow the virtual environment way shown below.*
 
-~*Note: You might encounter a problem with installing pandas. Scroll down to **"Solving pip pandas installation problem"** heading to resolve that.*~
 
 ***
 
 ## B. Using a virtual environment
-*This is the recommended way, to ensure you have the exact versions of dependencies that the programmer had at the time of making the software, and to have it not interfere with the rest of your system.*
+*This is the recommended way, to ensure you have the exact versions of python and dependencies that the programmer had at the time of making the software, and to avoid interference with the rest of your system. *
 
 1. Open Terminal (linux command prompt) and clone this repo to your side:  
 `git clone https://github.com/WRI-Cities/static-GTFS-manager.git`
@@ -24,23 +21,23 @@ python3 GTFSManager.py
 3. Install virtualenv in your system if not already installed:  
 `pip3 install virtualenv --user`
 
-4. Initiate a python3 virtual environment in /tmp and install the dependencies there
+4. Initiate a **python3.6** virtual environment in a new folder and activate it.
 ```
-virtualenv -p python3 /tmp/VIRTUAL
-source /tmp/VIRTUAL/bin/activate
-which python3
+virtualenv -p python3.6 ~/VIRTUAL
+source ~/VIRTUAL/bin/activate
+which python
 ```
 
-5. Last command shows from where the current python environment is running. It should come as `/tmp/VIRTUAL/bin/python3`
+5. Last command shows from where the current python environment is running. It should come as `[user home folder]/VIRTUAL/bin/python3`
 
-6. We'll be using `pip` the package installer to install the required python modules. Proceed with the next steps, and IF you encounter an error, please jump down to the heading **"Solving pip pandas installation problem"**, do one of the workarounds offered, then come back here and proceed.
+6. We'll be using `pip` the package installer to install the required python modules. Proceed with the next steps, ~~and IF you encounter an error, please jump down to the heading **"Solving pip pandas installation problem"**, do one of the workarounds offered, then come back here and proceed.~~
 
-7. Install the required python dependencies, in the virtual environment where it will not interfere with you system's main python:
-`pip3 install -r requirements.txt`  
-*Note: you can also just read requirements.txt and install the packages manually using `pip3 install package==version`*
+7. Install the required python dependencies, in the virtual environment where it will not interfere with you system's main python:  
+`pip install -r requirements.txt`  
+*Note: you can also just read requirements.txt and install each package manually using `pip install package==version`. You may have to do this if any one of the modules is showing an error in installation and you want to troubleshoot, or if you're using a customized version of one of the modules, etc.*
 
-8. Run GTFSManager.py in python3:  
-`python3 GTFSManager.py`
+8. Run GTFSManager.py in the python of the virtual environment (which is python 3.6):  
+`python GTFSManager.py`
 
 9. The program should load in a new web browser tab. You can now operate the program from your web browser. In case it doesn't load up, see the terminal for the URL, it is most likely `http://localhost:5000/` or so.
 
@@ -52,9 +49,9 @@ which python3
 
 11. The program will keep running while you operate on the browser. To terminate the program, come back to the Terminal and press `Ctrl+C` or close the window.
 
-12. To get out of the python3 virtual environment, run: `deactivate`. To get back in, run `source /tmp/VIRTUAL/bin/activate`. You may navigate to /tmp/ folder and delete off the VIRTUAL folder; it won't have any effect on the rest of your system. And on system reboot it'll probably get deleted on its own anyways.
+12. To get out of the python3.6 virtual environment, run: `deactivate`. To get back in, run `source ~/VIRTUAL/bin/activate`. You may navigate to your Home folder and delete off the VIRTUAL folder; it won't have any effect on the rest of your system.
 
-Note: During this whole time, we did create a virtual environment at `/tmp/VIRTUAL/` but in the Terminal we stayed at the program's working folder only. We didn't navigate anywhere else.
+Note: During this whole time, we did create a virtual environment at `~/VIRTUAL/` but in the Terminal we stayed at the program's working folder only. We didn't navigate anywhere else.
 
 
 ### All commands together
@@ -62,18 +59,24 @@ Note: During this whole time, we did create a virtual environment at `/tmp/VIRTU
 git clone https://github.com/WRI-Cities/static-GTFS-manager.git
 cd static-GTFS-manager
 pip install virtualenv --user
-virtualenv -p python3 /tmp/VIRTUAL
-source /tmp/VIRTUAL/bin/activate
-which python3
-pip3 install pip==9.0.3
+virtualenv -p python3.6 ~/VIRTUAL
+source ~/VIRTUAL/bin/activate
+which python
 pip install -r requirements.txt
-python3 GTFSManager.py
+python GTFSManager.py
 ```
-
-Note: If you want to keep a **permanent** virtual environment, you can setup the VIRTUAL folder under `/home/` or anywhere on your system ***that doesn't have a space in the path name***. This is a big current bug about pip installer in virtual environments: It can't tolerate spaces in the absolute path. Which is also why I didn't show a relative path way.. there's high chances one of your folders or even the hard drive name as a space in it.
-
 ----
+
 ## C. Notes, extended explanations
+
+### Python 3.6 and not 3.7
+As of Oct 2018, one of the modules required to run this program, PyTables, does not install in python 3.7 via the pip install.. command. Take a look at their page on pypi.org: https://pypi.org/project/tables/#files  
+No "cp37" version there. For this reason, as of now we can only run this in python upto 3.6.
+
+
+### Location of virtual environment
+You can setup the VIRTUAL folder under your user home folder (indicated by `~/`) or anywhere on your system ***that doesn't have a space in the path name***. This is a big current bug about virtual environments: It can't tolerate spaces in the absolute path. Which is also why I didn't show a relative path way.. there's a chance that the folder you're on has a space in its absolute path. This problem is only at the virtual env stage, though.. once that is set up it's ok to run things as you normally would, use "" quotes for filenames with spaces etc.
+
 
 ### Do we really need to be so strict about package versions?  
 Not really. This is just the recommended settings that we ***know*** to work for sure. Go ahead and try with the latest.. there might even be some improvements in performance! If the program is working fine with a later version, then please go to the requirements.txt file in this repo, edit it and make a pull request. We'll have to test the whole thing out properly though before proceeding.
