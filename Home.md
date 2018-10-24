@@ -15,3 +15,5 @@ Welcome to the static-GTFS-manager wiki!
 [[Chunking of larger tables in DB]]
 
 [[deleteRules.csv for deciding deleting or zapping]]
+
+[[static GTFS resources]]
