@@ -24,7 +24,7 @@ After that has happened, we can now run the application.
 ```
 docker run -it -p 5000:5000 -v "`pwd`":/app static-gtfs-manager
 ```
-**On Windows: **
+**On Windows:**
 ```
 docker run -it -p 5000:5000 -v "%cd%":/app static-gtfs-manager
 ```
