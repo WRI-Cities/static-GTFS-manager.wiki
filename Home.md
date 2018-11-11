@@ -8,6 +8,10 @@ Welcome to the static-GTFS-manager wiki!
 
 [[Deploy your own herokuapp instance]]
 
+[[Running with Docker on any OS]]
+
+----
+
 [[Changing the password]]
 
 [[Technical Overview]]
@@ -17,3 +21,5 @@ Welcome to the static-GTFS-manager wiki!
 [[deleteRules.csv for deciding deleting or zapping]]
 
 [[static GTFS resources]]
+
+[[utility: csv dump of db]]
