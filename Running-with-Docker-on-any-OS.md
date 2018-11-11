@@ -43,5 +43,6 @@ docker run -it -p 5000:5000 -v "D:\static-GTFS-manager\":/app static-gtfs-manage
 - `-p 5000:5000` : which port on your side will map to port 5000 of the program running in docker image. You can change the number on left side as per convenience.
 - `-v "[full path]":/app` : This is **very important** to make sure you don't lose all your work! By default, docker runs with a blank memory; it forgets everything that happened the last time. The database gets reset to "pristine state" every time we run it the program again.  
 - - The -v key tells it to keep a local persistent storage of changes done.  
-- - The left side before the `:` tells that your program folder location is the place to do persistent storage.
-- - The right side refers to the generic app location in the container.
+- - The left side before the `:` tells that your program folder location is the place to do persistent storage at.
+- - You can use another namespace instead of your program folder, like `-v persistent:/app` for example, but then where that data is located depends on the system installation, and it's up to you to make sure you don't lose your db suddenly. (issues posted in this regard will get a 'wontfix' label!)
+- - The right side refers to the generic app location in the container. `/app` contains the whole program.
