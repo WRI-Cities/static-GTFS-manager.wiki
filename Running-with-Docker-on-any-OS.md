@@ -20,29 +20,25 @@ It will take some time, especially if doing the first time. Screenshot:
 After that has happened, we can now run the application.  
 ### Run
 
-#### On Mac or Ubuntu/Linux : 
+**On Mac or Ubuntu/Linux:**
 ```
 docker run -it -p 5000:5000 -v "`pwd`":/app static-gtfs-manager
 ```
-Will explain this in detail below.
-
-#### Run On Windows:  
-Let's suppose that your program folder's absolute path is `D:\static-GTFS-manager\`.  
-This full path needs to be put after the `-v` in the run command. So,
+**On Windows: **
 ```
-docker run -it -p 5000:5000 -v "D:\static-GTFS-manager\":/app static-gtfs-manager
+docker run -it -p 5000:5000 -v "%cd%":/app static-gtfs-manager
 ```
 
 ### Explanation of run command:
 ```
 docker run -it -p 5000:5000 -v "`pwd`":/app static-gtfs-manager
 OR
-docker run -it -p 5000:5000 -v "D:\static-GTFS-manager\":/app static-gtfs-manager
+docker run -it -p 5000:5000 -v "%cd%":/app static-gtfs-manager
 ```
 - `docker run -it` : normal stuff
 - `-p 5000:5000` : which port on your side will map to port 5000 of the program running in docker image. You can change the number on left side as per convenience.
-- `-v "[full path]":/app` : This is **very important** to make sure you don't lose all your work! By default, docker runs with a blank memory; it forgets everything that happened the last time. The database gets reset to "pristine state" every time we run it the program again.  
-- - The -v key tells it to keep a local persistent storage of changes done.  
+- `-v "[full path]":/app` : This is **very important** to make sure you don't lose all your work! By default, docker runs with a "RAM" like memory: the database, even though telling on front end that it's been saved, gets reset to "factory setting" every time we run the program again. 
+- - The -v key tells it to keep a **local persistent storage** of all changes done.  
 - - The left side before the `:` tells that your program folder location is the place to do persistent storage at.
 - - You can use another namespace instead of your program folder, like `-v persistent:/app` for example, but then where that data is located depends on the system installation, and it's up to you to make sure you don't lose your db suddenly. (issues posted in this regard will get a 'wontfix' label!)
 - - The right side refers to the generic app location in the container. `/app` contains the whole program.
