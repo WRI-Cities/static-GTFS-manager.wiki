@@ -30,11 +30,6 @@ docker run -it -p 5000:5000 -v "%cd%":/app static-gtfs-manager
 ```
 
 ### Explanation of run command:
-```
-docker run -it -p 5000:5000 -v "`pwd`":/app static-gtfs-manager
-OR
-docker run -it -p 5000:5000 -v "%cd%":/app static-gtfs-manager
-```
 - `docker run -it` : normal stuff
 - `-p 5000:5000` : which port on your side will map to port 5000 of the program running in docker image. You can change the number on left side as per convenience.
 - `-v "[full path]":/app` : This is **very important** to make sure you don't lose all your work! By default, docker runs with a "RAM" like memory: the database, even though telling on front end that it's been saved, gets reset to "factory setting" every time we run the program again. 
