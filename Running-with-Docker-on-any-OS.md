@@ -5,6 +5,22 @@ Obviously :smile:
 Windows or Mac : https://www.docker.com/products/docker-desktop  
 Ubuntu / other : Lookup guides on the net. Here are two: [docs.docker.com](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [linux.com](https://www.linux.com/learn/intro-to-linux/2017/11/how-install-and-use-docker-linux)
 
+## Windows, .bat files
+- Double-click `win_docker_install.bat` to build and install for first time.
+- Double-click `win_docker_run.bat` to run the program.
+
+## Mac OS, .command files
+- Double-click `MacOS_docker_install.command` to build and install for first time.
+- In case the file doesn't execute, please set executable permissions on it. [See this](https://stackoverflow.com/a/9650209/4355695) for help. 
+- Double-click `win_docker_run.bat` to run the program.
+
+## Ubuntu / Linux, .sh files
+- (Seriously? This is literally equivalent to running in a python virtual environment!)
+- Double-click and run `docker_install.sh` in terminal, one-time, to install.
+- Double-click and run `docker_run.sh` in terminal whenever you want to run it.
+
+----
+
 ## Via command line  
 ### Build
 Get your Terminal / Command prompt to the program folder.
