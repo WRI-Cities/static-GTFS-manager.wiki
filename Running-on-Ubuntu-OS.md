@@ -1,16 +1,16 @@
-## A. Directly on system Python3
-Note: It is __recommended__ to go the virtual environment way instead. Still, if you're fine with it...  
-```
-~~ nope, do it in a virtual environment only. 
-I ain't looking into your bugs if you do this in the main env. 
-Scroll to next heading. ~~
-```
+## A. Double-click the binary
+- There should be a "linux_GTFSManager_executable" file in the top folder of the program. 
+- That's an executable binary for ubuntu/linux systems. 
+- Double-click it; you should get a popup asking whether to just Execute or Execute in Terminal. Choose the `in Terminal` option. 
+- That should start up the program. 
+- To close, come back to the terminal and Ctrl+C.
+- In case it doesn't open as an executable, you may have to set that file's permissions to executable by all. [See this guide](https://askubuntu.com/a/484719/730518) for help on doing that.
 
 
 ***
 
-## B. Using a virtual environment
-*This is the recommended way, to ensure you have the exact versions of python and dependencies that the programmer had at the time of making the software, and to avoid interference with the rest of your system.*
+## B. Using a Python 3.6 virtual environment
+*Note: Virtual environment of python 3.6 is the recommended way, to ensure you have the exact versions of python and dependencies that the programmer had at the time of making the software, and to avoid interference with the rest of your system. This repo's maintainers will not address user issues that arise from not using virtual environment.*
 
 ### All commands together
 ```
