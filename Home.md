@@ -8,7 +8,7 @@ Welcome to the static-GTFS-manager wiki!
 
 [[Deploy your own herokuapp instance]]
 
-[[Running with Docker on any OS]]
+[[Running with Docker on any OS]] (new!)
 
 ----
 
@@ -22,4 +22,4 @@ Welcome to the static-GTFS-manager wiki!
 
 [[static GTFS resources]]
 
-[[utility: csv dump of db]]
+[[utility: csv dump of db]] (new!)
