@@ -2,10 +2,12 @@
 
 Ref: this was set rolling by these issues posted on the repo: [Packaging for Linux](https://github.com/WRI-Cities/static-GTFS-manager/issues/129), [Packaging for macOS](https://github.com/WRI-Cities/static-GTFS-manager/issues/130). Give feedback, folks! Helps prioritize things. 
 
-## Step Zero : Install docker
+## Step Zero : Download this repo, and Install docker
 Obviously :smile:  
-Windows or Mac : https://www.docker.com/products/docker-desktop  
-Ubuntu / other : Lookup guides on the net. Here are two: [docs.docker.com](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [linux.com](https://www.linux.com/learn/intro-to-linux/2017/11/how-install-and-use-docker-linux)
+- Install docker: Windows or Mac : https://www.docker.com/products/docker-desktop  
+- Ubuntu / other : Lookup guides on the net, should be a `sudo apt install` command or two. Here are two: [docs.docker.com](https://docs.docker.com/install/linux/docker-ce/ubuntu/), [linux.com](https://www.linux.com/learn/intro-to-linux/2017/11/how-install-and-use-docker-linux)
+- Download the [latest release of static-GTFS-manager](https://github.com/WRI-Cities/static-GTFS-manager/releases) unzip it and get into the main program folder.
+
 
 ## Windows, .bat files
 - Double-click `win_docker_install.bat` to build and install for first time.
