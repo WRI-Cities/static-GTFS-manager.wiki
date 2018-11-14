@@ -16,7 +16,7 @@ Obviously :smile:
 ## Mac OS, .command files
 - Double-click `MacOS_docker_install.command` to build and install for first time.
 - In case the file doesn't execute, please set executable permissions on it. [See this](https://stackoverflow.com/a/9650209/4355695) for help. 
-- Double-click `win_docker_run.bat` to run the program.
+- Double-click `MacOS_docker_run.bat` to run the program.
 
 ## Ubuntu / Linux, .sh files
 - (Seriously? This is literally equivalent to running in a python virtual environment!)
