@@ -1,7 +1,7 @@
 1. Install MiniConda as per your OS and 32/64 bit: https://conda.io/miniconda.html . Choose the default options.. nothing special needed.
 2. Open Start Menu > Anaconda.. > Anaconda Prompt
 3. A command prompt (black dos box) will open. This is like the regular windows command prompt, but has the added functionality of having python commands working.
-4. You'll be at some C:\XYZ path. Navigate to the folder where you have cloned/unzipped this repo. (oh, in case you haven't already.. you do need to download this program's repo, dude! See the "Clone.." button around the top of the page.
+4. You'll be at some C:\XYZ path. Navigate to the folder where you have cloned/unzipped this repo. (oh, in case you haven't already.. you do need to download this program's repo :P See the "Clone.." button around the top of the page)
 5. Try running this command: `python GTFSManager.py` . You'll probably get an error saying a particular module is not found. We have to download and install some dependencies first. No worries, they're nicely listed in the `requirements.txt` file in the same folder.
 6. We now create a virtual environment (no it won't be another folder, stay where you are.. just run the commands huh?) and install the required python modules:
 7. Run these commands. You might be shown some prompts and asked to confirm. Just go with the flow.
