@@ -13,3 +13,11 @@ Some notes
 1. We need **feedback** of how the program runs on different Windows systems. If you experience problems, please file an issue with details of your OS (windows version, 64bit or 32bit etc) and if possible give the output that came on the dos-box. (unlikely as it'll probably close itself when an error happens.. try opening command-prompt in the folder and run `GTFSManager.exe` )
 
 1. Compatibility: This windows binary has been tested to work on a 32-bit Win7 Virtual OS ([from here](https://developer.microsoft.com/en-us/microsoft-edge/tools/vms/)), and 64-bit Win10 laptops as of Oct 2018. See [this issue](https://github.com/WRI-Cities/static-GTFS-manager/issues/63) for details and latest updates.
+
+## Note on .exe (windows binary) creation
+Why backend changes may need re-making of binary while frontend changes don't:  
+The .exe holds the python backend, while the frontend runs off the htmls and javascript code itself. So, when we make changes to javascript / html, they are reflected immediately (Ctrl+F5 to override your browser cache and load latest!). 
+
+For backend changes, users who are running the application by running the python code, will also get the latest stuff. But for .exe, there [is a process to be done](https://github.com/WRI-Cities/static-GTFS-manager/issues/63) on a proper windows computer in order to generate a fresh .exe . Unfortunately the main dev/maintainer of this project doesn't use windows and has to go out of his usual way to compile and create a fresh .exe binary. And it's not an easy process that can be done by borrowing anybody's laptop : Many things need to be installed on the windows machine first and not everyone may agree to experimenting with their windows machine. Therefore, making windows binaries is a high-committment process.
+
+We're open for volunteers who would like to help out regarding this! Contact nikhil.js [at] gmail.com .
